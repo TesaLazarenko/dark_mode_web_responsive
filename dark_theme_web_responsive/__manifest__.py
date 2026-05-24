@@ -31,6 +31,7 @@ are present; no configuration required.
     "installable": True,
     "application": False,
     "auto_install": True,
+    "images": ["static/description/banner.png"],
     "assets": {
         "web.assets_web_dark": [
             "dark_theme_web_responsive/static/src/**/*.dark.scss",
