@@ -1,0 +1,52 @@
+// Copyright 2026 Taras Shabarankyi
+// License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0.html)
+:root .o_grid_apps_menu[data-theme] {
+    --app-menu-background: url("../../img/home-menu-bg-overlay.svg"),
+    linear-gradient(
+            to bottom,
+            #{$o-gray-300},
+            #{$o-gray-300}
+    );
+    --app-menu-text-color: #{$o-gray-900};
+    --app-menu-text-shadow: none;
+    --app-menu-hover-background: #{$o-gray-300};
+}
+
+.o_grid_apps_menu {
+    .o_grid_apps_menu__button {
+        background: transparent;
+        color: var(--app-menu-text-color);
+
+        &:hover,
+        &:focus {
+            background-color: $o-gray-300;
+        }
+    }
+
+    .app-menu-container {
+        color: var(--app-menu-text-color);
+    }
+
+    .o-app-menu-item {
+        &__name {
+            color: var(--app-menu-text-color);
+            text-shadow: var(--app-menu-text-shadow);
+        }
+
+        &__icon {
+            background-color: rgba($o-black, 0.08);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        &__active {
+            color: $o-action;
+            text-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
+        }
+
+        &:hover,
+        &:focus {
+            background-color: var(--app-menu-hover-background) !important;
+            box-shadow: 0 6px 12px -8px rgba(0, 0, 0, 0.7);
+        }
+    }
+}

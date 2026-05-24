@@ -1,0 +1,53 @@
+// Copyright 2026 Taras Shabarankyi
+// License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0.html)
+.o-FileViewer-header,
+.o-FileViewer-toolbarButton {
+    --FileViewer-toolbarBgColor: #{$o-gray-200};
+    background-color: $o-gray-200 !important;
+    color: $o-gray-900 !important;
+}
+
+.o-FileViewer-header {
+    border-bottom: 1px solid rgba($o-black, 0.12);
+}
+
+.o-FileViewer-headerButton,
+.o-FileViewer-toolbarButton {
+    color: $o-gray-900 !important;
+
+    i,
+    a,
+    a.text-reset,
+    span {
+        color: $o-gray-900 !important;
+    }
+}
+
+.o-FileViewer-headerButton:hover {
+    background-color: $o-gray-400 !important;
+    color: $o-gray-900 !important;
+
+    i,
+    a,
+    a.text-reset,
+    span {
+        color: $o-gray-900 !important;
+    }
+}
+
+.o-FileViewer-view {
+    box-shadow: 0 0 40px $o-gray-300;
+}
+
+.o-FileViewer-toolbarButton:hover {
+    background-color: $o-gray-400 !important;
+    filter: none;
+}
+
+.o-FileViewer-toolbarButton.o_disabled {
+    color: rgba($o-black, 0.38) !important;
+
+    i {
+        color: rgba($o-black, 0.38) !important;
+    }
+}

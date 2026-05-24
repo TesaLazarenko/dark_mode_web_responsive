@@ -1,0 +1,63 @@
+// Copyright 2026 Taras Shabarankyi
+// License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0.html)
+:root .o_grid_apps_menu[data-theme] {
+    --apps-menu-scrollbar-background: #{$o-gray-500};
+    --apps-menu-empty-search-color: #{$o-gray-700};
+}
+
+.o_grid_apps_menu {
+    .search-container .search-input {
+        background-color: $o-gray-300 !important;
+        border: 1px solid rgba($o-black, 0.12);
+        box-shadow: none !important;
+        color: $o-gray-900 !important;
+
+        .search-icon { color: $o-gray-700 !important; }
+
+        .form-control {
+            color: $o-gray-900 !important;
+            &::placeholder {
+                color: $o-gray-700 !important;
+                opacity: 1;
+            }
+        }
+
+        &:focus-within {
+            border-color: $o-action;
+            box-shadow: 0 0 0 2px rgba($o-action, 0.25) !important;
+        }
+    }
+
+    .search-container {
+        .search-list::-webkit-scrollbar-thumb {
+            background: $o-gray-500;
+        }
+
+        .search-item {
+            background-color: $o-gray-300 !important;
+            box-shadow: none !important;
+            border: 1px solid rgba($o-black, 0.12);
+
+            &__name {
+                color: $o-gray-900 !important;
+                text-shadow: none !important;
+            }
+            b { color: $o-gray-900 !important; }
+
+            &.highlight,
+            &:hover {
+                background-color: $o-gray-400 !important;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4) !important;
+            }
+        }
+
+        .search-item-divider hr {
+            background-color: rgba($o-black, 0.12) !important;
+            opacity: 1;
+        }
+
+        .empty-search-item {
+            color: $o-gray-700 !important;
+        }
+    }
+}
